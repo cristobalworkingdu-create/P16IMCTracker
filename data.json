@@ -1151,7 +1151,8 @@
     "第三方声量起步：11/19 新闻稿统一了“11/16 正式上市、官网售 Pro / Elite”的口径；TikTok 达人 8 条视频引导“orange cart”，显示 P16 可能已上 TikTok Shop 联盟，但单条播放仅约 80–560，官方 TikTok 账号仍未启用。",
     "达人 / 媒体放量（11/29 补录）：11/21–11/27 出现 Instagram 达人 4 位、YouTube 评测 1 条、Generation Iron 评测文章 1 篇、TikTok 第二位带货达人。@starboy_camair 推日训练 1,558 赞、74 评论，远高于官方帖；Dr. Dave Candy 以专业角度做垂直 / 斜轨对比并启用专属码 p16dave，可据此追踪达人转化。",
     "EDM：11/25–11/27 四封黑五邮件恢复 P16 入口，但为多产品邮件中的模块，P16 点击合计仅 20 人；售后流程本周 P16 点击约 39 人，老客交叉销售有一定空间。",
-    "社媒（11/29 更正）：官方 Instagram 11/22、11/27 各 1 篇 P16 帖（10 赞、8 赞），YouTube 11/25、11/27 两条 P16 Shorts（424、239 播放），Facebook 同步；上期“本期无 P16 新内容”的判断有误。官方帖互动仍为个位数，Threads 无更新，X 本次未能核查。YouTube 发布片升至约 5.2 万播放。"
+    "社媒（11/29 更正）：官方 Instagram 11/22、11/27 各 1 篇 P16 帖（10 赞、8 赞），YouTube 11/25、11/27 两条 P16 Shorts（424、239 播放），Facebook 同步；上期“本期无 P16 新内容”的判断有误。官方帖互动仍为个位数，Threads 无更新，X 本次未能核查。YouTube 发布片升至约 5.2 万播放。",
+    "12/7 补录：Instagram 达人 @starboy_camair 11/28 第二条 P16 Reel（1,522 赞）；X 11/27 同步发布五动作短视频（144 浏览），为 10/23 后 X 首条帖子。"
    ],
    "next": [
     "11/30 黑五结束后的价格与权益口径（是否延续 Cyber Monday），以及“限 300 单”文案是否撤下",
@@ -1254,7 +1255,7 @@
       "subject": "🚨 Buy More, Save More Is Live: Get Up to an Extra 15% OFF Black Friday Prices!",
       "recipients": 72212,
       "delivered": 72007,
-      "open": 55.0,
+      "open": 55,
       "click": 0.41,
       "ctor": 0.74,
       "clickers": 293,
@@ -1413,7 +1414,7 @@
       "date": "2026-11-22",
       "platform": "Instagram",
       "title": "A DIFFERENT ANGLE. A WHOLE NEW WAY TO TRAIN.（补录）",
-      "likes": 10,
+      "likes": 12,
       "comments": 0,
       "views": null,
       "url": "https://www.instagram.com/p/DgEiQANF-5M/"
@@ -1422,8 +1423,8 @@
       "date": "2026-11-23",
       "platform": "Instagram（达人）",
       "title": "Monday Push Day…（@starboy_camair）",
-      "likes": 1558,
-      "comments": 74,
+      "likes": 1678,
+      "comments": 75,
       "views": null,
       "url": "https://www.instagram.com/reel/DgF0PiAqwW4/"
      },
@@ -1431,16 +1432,16 @@
       "date": "2026-11-23",
       "platform": "YouTube（达人）",
       "title": "Merach P16 smith machine is (LEGIT)（Science Based Fitness Reviews）",
-      "likes": 7,
+      "likes": 8,
       "comments": null,
-      "views": 564,
+      "views": 679,
       "url": "https://www.youtube.com/shorts/I5QexU6bbVI"
      },
      {
       "date": "2026-11-24",
       "platform": "Instagram（达人）",
       "title": "This is everything you need to stay consistent at home（@thejamestownsend）",
-      "likes": 60,
+      "likes": 63,
       "comments": 2,
       "views": null,
       "url": "https://www.instagram.com/reel/DgJSEHjpyzv/"
@@ -1451,7 +1452,7 @@
       "title": "They Said an Angled Smith Only Lives in Commercial Gyms. Mine’s at Home.（Shorts）",
       "likes": 3,
       "comments": null,
-      "views": 424,
+      "views": 467,
       "url": "https://www.youtube.com/shorts/gPrECay1aE4"
      },
      {
@@ -1476,8 +1477,8 @@
       "date": "2026-11-27",
       "platform": "Instagram",
       "title": "ONE HOME GYM. ENDLESS WAYS TO GET STRONG.",
-      "likes": 8,
-      "comments": 0,
+      "likes": 12,
+      "comments": 2,
       "views": null,
       "url": "https://www.instagram.com/reel/DgPZYlqimRl/"
      },
@@ -1485,9 +1486,9 @@
       "date": "2026-11-27",
       "platform": "YouTube",
       "title": "One Home Gym. Five Strength Moves. | MERACH P16（Shorts）",
-      "likes": 0,
+      "likes": 1,
       "comments": null,
-      "views": 239,
+      "views": 296,
       "url": "https://www.youtube.com/shorts/5U6yaS27irQ"
      },
      {
@@ -1507,6 +1508,24 @@
       "comments": 0,
       "views": 495,
       "url": "https://www.tiktok.com/@100proofflowfitness/video/7713675073193905421"
+     },
+     {
+      "date": "2026-11-28",
+      "platform": "Instagram（达人）",
+      "title": "Want to grow your legs…（@starboy_camair，补录）",
+      "likes": 1522,
+      "comments": 61,
+      "views": null,
+      "url": "https://www.instagram.com/reel/DgSzbGEKAuV/"
+     },
+     {
+      "date": "2026-11-27",
+      "platform": "X",
+      "title": "ONE HOME GYM. ENDLESS WAYS TO GET STRONG.（补录）",
+      "likes": 0,
+      "comments": 0,
+      "views": 144,
+      "url": "https://x.com/Merachfit/status/2126259253945974917"
      }
     ]
    }
@@ -1521,7 +1540,8 @@
     "零售：Best Buy 上架 ELITE（MR-P16B3），售价与官网一致，但标“Comp. Value $3,699.99 / Save $800”，与官网原价及黑五权益口径不一致；页面不含 P16 名称与 Quick-Tilt 品名，品牌词搜索难以承接。新闻稿此前称零售走 Standard 版，实际上架为 ELITE。",
     "补录：11/29 官网 ELITE、PRO 各 1 单，第 8 期合计 10 单，累计 23 单（ELITE 17 / PRO 6）；11/29 两封黑五邮件 P16 点击 8 人；TikTok 达人 @100proofflowfitness 11/29 新视频（495 播放）。",
     "EDM / SMS：11/28–11/29 两条黑五 SMS（送达约 4,900 / 条）均未提及 P16；黑五全程未发 P16 专题邮件，P16 仅以模块形式出现。",
-    "社媒：Instagram、YouTube、Threads、TikTok 官方账号 11/28 后无 P16 新内容；YouTube 发布片升至 52,202 播放。X、Facebook 本期未单独核查。"
+    "社媒：Instagram、YouTube、Threads、TikTok 官方账号 11/28 后无 P16 新内容；YouTube 发布片升至 52,202 播放。X、Facebook 本期未单独核查。",
+    "12/7 补录：11/30 官网 ELITE 2 单（第 9 期 2 单，累计 25 单）；11/30 “Athletes’ Choice”邮件 P16 点击 3 人；Instagram 达人 @therealmaddyotto 11/30 合作 Reel（141 赞）。"
    ],
    "next": [
     "12/1 起黑五结束后的价格与权益口径（P16-150OFF、“限 300 单”、保价）是否更新",
@@ -1530,8 +1550,32 @@
     "达人专属码（p16dave 等）订单归因与后续合作排期"
    ],
    "metrics": {
-    "edm": [],
-    "social": []
+    "edm": [
+     {
+      "date": "2026-11-30",
+      "subject": "🏆 Last 24 Hours: Athletes’ Choice Up to 15% OFF!",
+      "recipients": 83564,
+      "delivered": 83389,
+      "open": 73.7,
+      "click": 0.09,
+      "ctor": 0.13,
+      "clickers": 78,
+      "p16": 3,
+      "unsub": 0.44,
+      "note": "黑五最后一天多产品邮件，含 P16 商品页入口（12/7 补录）"
+     }
+    ],
+    "social": [
+     {
+      "date": "2026-11-30",
+      "platform": "Instagram（达人）",
+      "title": "Glute day just using my new smith machine（@therealmaddyotto，补录）",
+      "likes": 141,
+      "comments": 34,
+      "views": null,
+      "url": "https://www.instagram.com/reel/DgYCPnohLNz/"
+     }
+    ]
    },
    "quality": [
     {
@@ -1557,6 +1601,203 @@
      "good": "",
      "issue": "黑五最后一天各官方渠道无 P16 专属内容。",
      "advice": "Cyber Monday 后对 P16 高意向人群补发 1 封专题邮件。"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-07",
+   "label": "第 10 期 · 12/7",
+   "asOf": "2026-12-07",
+   "stage": 4,
+   "summary": "本期（12/1–12/7）黑五结束，官网切换圣诞阶段：P16 价格不变，改为满额立减（满 $1,500 / $2,500 / $3,500 减 $100 / $150 / $200）加赠品，落地页改版并撤下价格与权益模块。12/2 发出黑五后首封 P16 专题邮件，P16 链接点击 143 人。头部 KOL 评测落地：Frank Medrano（182 万订阅）12/1 发布 12 分钟评测，@starboy_camair 第三条合作内容获 3,926 赞，Fred Duncan、Generation Iron 跟进，达人专属码增至 p16frank、p16fred。官方 YouTube 新增 2 条 Shorts（各约 1,100 播放）。官网 P16 本期 3 单，累计 28 单（ELITE 21 / PRO 7）。",
+   "observations": [
+    "KOL：本期第三方内容是主要声量来源。Frank Medrano 长视频评测 6,301 播放，@starboy_camair 肩部训练 Reel 3,926 赞（IG + TikTok 约 1.3 万播放），Fred Duncan IG 508 赞；三位均附专属码或点名 P16，互动为官方账号的数十至数百倍。",
+    "EDM：12/2 专题邮件 P16 点击 143 人，为黑五后最高，但低于 11/3–11/16 四封专题（159–237 人）；打开率 44.2%、退订率 0.53%。12/4 圣诞邮件 P16 模块 13 人，12/6 邮件无 P16 入口。自动化流程（含 Welcome Flow 新增 P16 入口）本期 P16 点击约 60 人。",
+    "官网：圣诞阶段文案已统一，早鸟与黑五残留清理完毕；但落地页不再展示价格、权益与赠品，需跳转商品页才能看到；页脚“refundable deposit”预售文案与安装页“Standard / Pro”命名仍未更新。",
+    "销售：本期 3 单（12/2 PRO、12/4 ELITE、12/5 ELITE），与黑五后半段节奏持平，未见 KOL 内容带来明显增量；专属码订单需在 Shopify 核对。",
+    "补录：11/30 官网 ELITE 2 单、11/30 邮件 P16 点击 3 人、@therealmaddyotto 11/30 合作 Reel 归入第 9 期；@starboy_camair 11/28 腿部训练 Reel、X 11/27 同步帖归入第 8 期。"
+   ],
+   "next": [
+    "达人专属码（p16frank、p16fred、p16dave 等）订单归因，评估 KOL ROI",
+    "落地页补回价格、圣诞权益与购买按钮，清理“refundable deposit”文案",
+    "圣诞截单前（约 12/15）补发 1 封 P16 专题或礼品指南邮件",
+    "官方 Instagram / Facebook 转发 KOL 内容，提升官方账号互动",
+    "首批用户安装反馈与评价（官网、Best Buy 均暂无评价）"
+   ],
+   "metrics": {
+    "edm": [
+     {
+      "date": "2026-12-02",
+      "subject": "🏋️ Stop Letting Smith Machines Strain You!",
+      "recipients": 65173,
+      "delivered": 65067,
+      "open": 44.2,
+      "click": 0.29,
+      "ctor": 0.66,
+      "clickers": 191,
+      "p16": 143,
+      "unsub": 0.53,
+      "note": "第五封 P16 专题邮件；预览文案“FREE $129.98 Gift Bundle + Up to $200 OFF”；受众含 Early Bird 名单、P16 点击与 P16 高意向人群"
+     },
+     {
+      "date": "2026-12-04",
+      "subject": "🎄 Christmas Sale Is Here: Up to 40% OFF!",
+      "recipients": 66162,
+      "delivered": 66039,
+      "open": 42.1,
+      "click": 0.92,
+      "ctor": 2.17,
+      "clickers": 605,
+      "p16": 13,
+      "unsub": 0.33,
+      "note": "圣诞促销多产品邮件，含 P16 商品页入口"
+     },
+     {
+      "date": "2026-12-06",
+      "subject": "Brand Campaign Recap（W60 / LM2026）",
+      "recipients": 66836,
+      "delivered": 66754,
+      "open": 31.1,
+      "click": 0.24,
+      "ctor": 0.78,
+      "clickers": 162,
+      "p16": 0,
+      "unsub": 0.31,
+      "note": "品牌活动回顾，未检出 P16 点击"
+     }
+    ],
+    "social": [
+     {
+      "date": "2026-12-01",
+      "platform": "YouTube",
+      "title": "Full-Body Workout on One Machine | MERACH P16（Shorts）",
+      "likes": 10,
+      "comments": null,
+      "views": 1159,
+      "url": "https://www.youtube.com/shorts/Ydr_VJT6Ihk"
+     },
+     {
+      "date": "2026-12-01",
+      "platform": "YouTube（达人）",
+      "title": "One Pull Changes EVERYTHING - MERACH P16 Review（Frank Medrano）",
+      "likes": 52,
+      "comments": null,
+      "views": 6301,
+      "url": "https://www.youtube.com/watch?v=QUw8m-tpIT4"
+     },
+     {
+      "date": "2026-12-02",
+      "platform": "Instagram（达人）",
+      "title": "want 3D or Boulder Shoulders…（@starboy_camair）",
+      "likes": 3926,
+      "comments": 78,
+      "views": null,
+      "url": "https://www.instagram.com/reel/DgdUzzrKQbR/"
+     },
+     {
+      "date": "2026-12-02",
+      "platform": "TikTok（达人）",
+      "title": "Shoulders Demolition Using @MERACH P16…（@starboy_camair）",
+      "likes": null,
+      "comments": null,
+      "views": 13200,
+      "url": "https://www.tiktok.com/@starboy_camair/video/7714788296471121165"
+     },
+     {
+      "date": "2026-12-02",
+      "platform": "Instagram（达人）",
+      "title": "I LOVE the Smith machine…（@fred_duncan）",
+      "likes": 508,
+      "comments": 33,
+      "views": null,
+      "url": "https://www.instagram.com/reel/DgcwD0BP01X/"
+     },
+     {
+      "date": "2026-12-02",
+      "platform": "X（达人）",
+      "title": "I LOVE the Smith machine…（@Fred__Duncan）",
+      "likes": 34,
+      "comments": 1,
+      "views": null,
+      "url": "https://x.com/Fred__Duncan/status/2128141395789840793"
+     },
+     {
+      "date": "2026-12-03",
+      "platform": "YouTube",
+      "title": "Glute-Biased Squats with an Angled Smith at Home | MERACH P16（Shorts）",
+      "likes": 6,
+      "comments": null,
+      "views": 1054,
+      "url": "https://www.youtube.com/shorts/1zSlbOp-avw"
+     },
+     {
+      "date": "2026-12-06",
+      "platform": "TikTok（达人）",
+      "title": "The MERACH P16 All-in-One Home Gym gives you a dual-angle Smith…（@100proofflowfitness）",
+      "likes": 7,
+      "comments": 0,
+      "views": 288,
+      "url": "https://www.tiktok.com/@100proofflowfitness/video/7716311069131803918"
+     },
+     {
+      "date": "2026-12-06",
+      "platform": "TikTok（达人）",
+      "title": "MERACH P16 All-in-One Home Gym…（@100proofflowfitness）",
+      "likes": 4,
+      "comments": 0,
+      "views": 141,
+      "url": "https://www.tiktok.com/@100proofflowfitness/video/7716256673593101582"
+     }
+    ]
+   },
+   "quality": [
+    {
+     "channel": "KOL / 媒体",
+     "rating": "优",
+     "stats": "Frank Medrano 评测 6,301 播放 · @starboy_camair 3,926 赞 · Fred Duncan 508 赞 · Generation Iron 专题 · TikTok 达人 2 条",
+     "good": "首条头部 KOL 长视频评测落地，内容覆盖评测、训练演示与观点类；多位达人附专属码，便于归因。",
+     "issue": "达人内容未被官方账号转发；转化效果尚无数据。",
+     "advice": "按专属码统计订单，官方账号与邮件转引 KOL 内容。"
+    },
+    {
+     "channel": "EDM",
+     "rating": "良",
+     "stats": "3 封 · P16 链接点击 156 人（专题 143 人）· 专题打开率 44.2%",
+     "good": "黑五后及时以专题邮件承接，痛点切入（传统 Smith 机伤身体）并给出赠品与满减。",
+     "issue": "专题点击低于前四封；退订率 0.53% 偏高；12/6 邮件无 P16 入口。",
+     "advice": "圣诞截单前补发 1 封，引用 KOL 评测作社会证明。"
+    },
+    {
+     "channel": "官网",
+     "rating": "中",
+     "stats": "圣诞阶段满额立减 + 赠品 · 本期 3 单 · 累计 28 单",
+     "good": "早鸟与黑五残留文案清理完毕，商品页权益清晰，Strength 页 P16 重新置顶并配搭配加购。",
+     "issue": "落地页撤下价格与权益；页脚仍有预售 deposit 文案；安装页版本名不一致。",
+     "advice": "落地页补回价格、权益与购买按钮，统一版本命名。"
+    },
+    {
+     "channel": "YouTube",
+     "rating": "中",
+     "stats": "官方 Shorts 2 条 · 合计 2,213 播放 · 16 赞",
+     "good": "内容聚焦训练动作，单条播放约 1,100，高于 11/25–11/27 的两条 Shorts。",
+     "issue": "互动仍低，未附商品链接。",
+     "advice": "Shorts 置顶评论附商品页链接，联动 KOL 评测。"
+    },
+    {
+     "channel": "Google 搜索广告",
+     "rating": "良",
+     "stats": "品牌词广告在投 · 文案更新为“Shop P16 Now”",
+     "good": "文案转为直接购买引导，与现货状态一致。",
+     "issue": "投放数据未接入。",
+     "advice": "接入 Google Ads 数据，加测圣诞权益文案。"
+    },
+    {
+     "channel": "Instagram / Facebook / X / Threads / Reddit / SMS / 零售 / PR 新闻稿",
+     "rating": "—",
+     "stats": "本期无官方 P16 新内容（Facebook 未能核查；Best Buy 页面无变化）",
+     "good": "",
+     "issue": "官方 Instagram 本期仅发布 W60 与 LM2026 内容；12/1 SMS 未提及 P16；Best Buy 仍无评价。",
+     "advice": "官方社媒转发达人内容，保持每周至少 1 条 P16。"
     }
    ]
   }
@@ -3258,7 +3499,7 @@
    ],
    "title": "Instagram 达人 @starboy_camair：Monday Push Day",
    "summary": "健身达人发布居家推日训练 Reel，使用 P16 完成训练，文案附 P16 开售权益。为目前互动最高的 P16 单条内容。",
-   "engagement": "1,558 赞 · 74 评论",
+   "engagement": "1,678 赞 · 75 评论（12/7）",
    "links": [
     {
      "label": "Instagram Reel",
@@ -3365,17 +3606,18 @@
    "id": "e074",
    "date": "2026-11-27",
    "approx": false,
-   "channel": "Instagram / Facebook / YouTube",
-   "account": "merachfit / Merachfit.us / @Merachfit",
+   "channel": "Instagram / Facebook / YouTube / X",
+   "account": "merachfit / Merachfit.us / @Merachfit / @Merachfit",
    "kind": "official",
    "groups": [
     "Instagram",
     "Facebook",
-    "YouTube"
+    "YouTube",
+    "X"
    ],
    "title": "ONE HOME GYM. ENDLESS WAYS TO GET STRONG.",
-   "summary": "黑五当天官方短视频：高位下拉、Smith 卧推、深蹲、俯身划船、硬拉五个动作展示一体化训练，三平台同步。",
-   "engagement": "IG 8 赞 · 0 评论；YouTube 239 播放",
+   "summary": "黑五当天官方短视频：高位下拉、Smith 卧推、深蹲、俯身划船、硬拉五个动作展示一体化训练，三平台同步。12/7 补录：X 同日同步发布，为 10/23 后 X 首条帖子。",
+   "engagement": "IG 12 赞 · 2 评论；YouTube 296 播放；X 144 浏览 · 0 互动（12/7）",
    "links": [
     {
      "label": "Instagram Reel",
@@ -3388,6 +3630,10 @@
     {
      "label": "Facebook 主页",
      "url": "https://www.facebook.com/merachfit.us/"
+    },
+    {
+     "label": "X 帖子",
+     "url": "https://x.com/Merachfit/status/2126259253945974917"
     }
    ],
    "week": "2026-11-23"
@@ -3518,6 +3764,328 @@
      "url": "https://www.bestbuy.com/product/merach-smith-machine-power-rack-7-dual-path-bar-21-cable-system-2000-lbs-capacity-blue/J3R8V2V7YX/sku/13291354"
     }
    ]
+  },
+  {
+   "id": "e081",
+   "week": "2026-11-30",
+   "date": "2026-11-30",
+   "channel": "EDM",
+   "account": "Klaviyo",
+   "kind": "official",
+   "groups": [
+    "EDM"
+   ],
+   "title": "黑五最后 24 小时邮件 “Athletes’ Choice”（补录）",
+   "summary": "11/30 “Last 24 Hours: Athletes’ Choice Up to 15% OFF!” 多产品邮件附 P16 商品页入口，P16 链接点击 3 人；同日纯文本邮件与 Cyber Monday 短信未含 P16。",
+   "engagement": "送达 83,389 · 打开率 73.7% · P16 点击 3 人",
+   "links": [
+    {
+     "label": "P16 商品页",
+     "url": "https://merachfit.com/products/all-in-one-angled-smith-machine-p16"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e082",
+   "week": "2026-11-30",
+   "date": "2026-11-30",
+   "channel": "KOL / 媒体",
+   "account": "@therealmaddyotto",
+   "kind": "third",
+   "groups": [
+    "KOL / 媒体",
+    "Instagram"
+   ],
+   "title": "Instagram 达人 @therealmaddyotto：居家臀腿训练（补录）",
+   "summary": "妈妈健身博主使用 MERACH Smith 机完成臀腿训练 Reel，与 @merachfit 合作发布。",
+   "engagement": "141 赞 · 34 评论",
+   "links": [
+    {
+     "label": "Instagram Reel",
+     "url": "https://www.instagram.com/reel/DgYCPnohLNz/"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e083",
+   "week": "2026-11-23",
+   "date": "2026-11-28",
+   "channel": "KOL / 媒体",
+   "account": "@starboy_camair",
+   "kind": "third",
+   "groups": [
+    "KOL / 媒体",
+    "Instagram"
+   ],
+   "title": "Instagram 达人 @starboy_camair：腿部训练（补录）",
+   "summary": "继 11/23 推日训练后第二条 P16 合作 Reel，居家腿部训练；文案将型号误写为“P19”。",
+   "engagement": "1,522 赞 · 61 评论",
+   "links": [
+    {
+     "label": "Instagram Reel",
+     "url": "https://www.instagram.com/reel/DgSzbGEKAuV/"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e084",
+   "week": "2026-12-07",
+   "date": "2026-12-02",
+   "channel": "EDM",
+   "account": "Klaviyo",
+   "kind": "official",
+   "groups": [
+    "EDM"
+   ],
+   "title": "第五封 P16 专题邮件：Stop Letting Smith Machines Strain You!",
+   "summary": "黑五后首封 P16 专题邮件，以“传统 Smith 机伤身体”切入，预览文案“FREE $129.98 Gift Bundle + Up to $200 OFF”，对应官网圣诞阶段的 P16 满额立减与赠品；受众含 Early Bird 名单、P16 点击与 P16 高意向人群，A/B 测试发送时间。",
+   "engagement": "送达 65,067 · 打开率 44.2% · P16 点击 143 人",
+   "links": [
+    {
+     "label": "P16 商品页",
+     "url": "https://merachfit.com/products/all-in-one-angled-smith-machine-p16"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e085",
+   "week": "2026-12-07",
+   "date": "2026-12-04",
+   "channel": "EDM",
+   "account": "Klaviyo",
+   "kind": "official",
+   "groups": [
+    "EDM"
+   ],
+   "title": "圣诞促销邮件附 P16 入口",
+   "summary": "“Christmas Sale Is Here: Up to 40% OFF!” 多产品邮件附 P16 商品页入口，P16 链接点击 13 人；12/6 品牌回顾邮件（W60 / LM2026）未含 P16。",
+   "engagement": "送达 66,039 · 点击率 0.92% · P16 点击 13 人",
+   "links": [
+    {
+     "label": "P16 商品页",
+     "url": "https://merachfit.com/products/all-in-one-angled-smith-machine-p16"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e086",
+   "week": "2026-12-07",
+   "date": "2026-12-07",
+   "approx": true,
+   "channel": "官网",
+   "account": "merachfit.com",
+   "kind": "official",
+   "groups": [
+    "官网"
+   ],
+   "title": "官网切换圣诞阶段：P16 满额立减，落地页改版",
+   "summary": "商品页标“CHRISTMAS SPECIAL”，PRO $2,299.99 / ELITE $2,899.99 不变，黑五 P16-150OFF、“限 300 单”与早鸟标签已撤下，改为“P16 Tiered Savings”满 $1,500 / $2,500 / $3,500 立减 $100 / $150 / $200，并附赠品与搭配加购（P18 训练凳、杠铃片等）。落地页改版：主标题“Two Bar Paths. One Pull.”，新增安全测试数据、“A Full Gym. Just 38 Sq. Ft.”与“Build Your Home Gym”搭配区，不再展示价格与权益；页脚仍有“refundable deposit”预售文案。Strength 分类页 P16 重新置顶。安装服务页仍为 Standard / Pro 两种配置。日期为核查日。",
+   "engagement": "官网 P16 本期 3 单（12/2 PRO、12/4 ELITE、12/5 ELITE）",
+   "links": [
+    {
+     "label": "P16 商品页",
+     "url": "https://merachfit.com/products/all-in-one-angled-smith-machine-p16"
+    },
+    {
+     "label": "P16 落地页",
+     "url": "https://merachfit.com/pages/p16-all-in-one-angled-smith-machine"
+    },
+    {
+     "label": "Strength 分类页",
+     "url": "https://merachfit.com/collections/strength"
+    }
+   ]
+  },
+  {
+   "id": "e087",
+   "week": "2026-12-07",
+   "date": "2026-12-01",
+   "channel": "YouTube",
+   "account": "@Merachfit",
+   "kind": "official",
+   "groups": [
+    "YouTube"
+   ],
+   "title": "Full-Body Workout on One Machine | MERACH P16（Shorts）",
+   "summary": "官方 Shorts：上斜卧推、高位下拉、坐姿划船、Smith 深蹲、弯举与俯身划船在同一台机器完成。",
+   "engagement": "1,159 播放 · 10 赞",
+   "links": [
+    {
+     "label": "YouTube Shorts",
+     "url": "https://www.youtube.com/shorts/Ydr_VJT6Ihk"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e088",
+   "week": "2026-12-07",
+   "date": "2026-12-03",
+   "channel": "YouTube",
+   "account": "@Merachfit",
+   "kind": "official",
+   "groups": [
+    "YouTube"
+   ],
+   "title": "Glute-Biased Squats with an Angled Smith at Home | MERACH P16（Shorts）",
+   "summary": "官方 Shorts：用 7° 斜轨做臀部发力深蹲，突出斜轨的训练价值。",
+   "engagement": "1,054 播放 · 6 赞",
+   "links": [
+    {
+     "label": "YouTube Shorts",
+     "url": "https://www.youtube.com/shorts/1zSlbOp-avw"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e089",
+   "week": "2026-12-07",
+   "date": "2026-12-01",
+   "channel": "KOL / 媒体",
+   "account": "Frank Medrano",
+   "kind": "third",
+   "groups": [
+    "KOL / 媒体",
+    "YouTube"
+   ],
+   "title": "Frank Medrano 评测：One Pull Changes EVERYTHING - MERACH P16 Review",
+   "summary": "182 万订阅健身博主发布 12 分 36 秒 P16 横版评测，围绕“一拉切换垂直 / 7° 斜轨、无需工具”展开，附专属折扣码 p16frank。为 P16 首条头部 KOL 长视频评测。",
+   "engagement": "6,301 播放 · 52 赞（12/7）",
+   "links": [
+    {
+     "label": "YouTube 视频",
+     "url": "https://www.youtube.com/watch?v=QUw8m-tpIT4"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e090",
+   "week": "2026-12-07",
+   "date": "2026-12-02",
+   "channel": "KOL / 媒体",
+   "account": "@starboy_camair",
+   "kind": "third",
+   "groups": [
+    "KOL / 媒体",
+    "Instagram",
+    "TikTok"
+   ],
+   "title": "达人 @starboy_camair：肩部训练（Instagram / TikTok）",
+   "summary": "第三条 P16 合作内容，居家肩部训练，Instagram 与 TikTok 同步发布（Facebook 亦有转发），文案点名“P16 adjustable angled smith machine”。为目前互动最高的 P16 单条内容。",
+   "engagement": "IG 3,926 赞 · 78 评论；TikTok 约 1.3 万播放",
+   "links": [
+    {
+     "label": "Instagram Reel",
+     "url": "https://www.instagram.com/reel/DgdUzzrKQbR/"
+    },
+    {
+     "label": "TikTok 视频",
+     "url": "https://www.tiktok.com/@starboy_camair/video/7714788296471121165"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e091",
+   "week": "2026-12-07",
+   "date": "2026-12-02",
+   "channel": "KOL / 媒体",
+   "account": "Fred Duncan",
+   "kind": "third",
+   "groups": [
+    "KOL / 媒体",
+    "Instagram",
+    "X"
+   ],
+   "title": "Fred Duncan：I LOVE the Smith machine（Instagram / X）",
+   "summary": "教练型博主发布为 Smith 机正名的观点视频，使用 P16 演示，附专属码 p16fred（8% off）；Instagram 与 X 同步。",
+   "engagement": "IG 508 赞 · 33 评论；X 34 赞 · 2 转发",
+   "links": [
+    {
+     "label": "Instagram Reel",
+     "url": "https://www.instagram.com/reel/DgcwD0BP01X/"
+    },
+    {
+     "label": "X 帖子",
+     "url": "https://x.com/Fred__Duncan/status/2128141395789840793"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e092",
+   "week": "2026-12-07",
+   "date": "2026-12-03",
+   "approx": true,
+   "channel": "KOL / 媒体",
+   "account": "Generation Iron",
+   "kind": "third",
+   "groups": [
+    "KOL / 媒体"
+   ],
+   "title": "Generation Iron：The Best Piece of Home Gym Equipment",
+   "summary": "继 11/24 单品评测后，Generation Iron 发布“最佳一体化家庭健身器材”文章，主推 MERACH P16。日期按搜索结果“4 天前”推算。",
+   "engagement": "—",
+   "links": [
+    {
+     "label": "Generation Iron 文章",
+     "url": "https://generationiron.com/best-all-in-one-home-gym-equipment/"
+    }
+   ]
+  },
+  {
+   "id": "e093",
+   "week": "2026-12-07",
+   "date": "2026-12-06",
+   "channel": "TikTok",
+   "account": "@100proofflowfitness",
+   "kind": "third",
+   "groups": [
+    "TikTok",
+    "KOL / 媒体"
+   ],
+   "title": "TikTok 达人 @100proofflowfitness 新增 2 条 P16 视频",
+   "summary": "带货达人 12/6 再发 2 条 P16 视频（双角度 Smith、一体化家庭健身房），同日还发布多条其他品牌商品视频。日期按视频 ID 推算。",
+   "engagement": "合计 429 播放 · 11 赞",
+   "links": [
+    {
+     "label": "TikTok 视频 1",
+     "url": "https://www.tiktok.com/@100proofflowfitness/video/7716311069131803918"
+    },
+    {
+     "label": "TikTok 视频 2",
+     "url": "https://www.tiktok.com/@100proofflowfitness/video/7716256673593101582"
+    }
+   ],
+   "approx": false
+  },
+  {
+   "id": "e094",
+   "week": "2026-12-07",
+   "date": "2026-12-07",
+   "approx": true,
+   "channel": "Google 搜索广告",
+   "account": "merachfit.com",
+   "kind": "official",
+   "groups": [
+    "Google 搜索广告"
+   ],
+   "title": "P16 品牌词广告文案更新：Shop P16 Now",
+   "summary": "搜索“Merach P16”可见官方广告“MERACH Official P16 - Shop P16 Now”，描述“Dual-angle Smith: vertical or 7 deg. Free-weight feel with backup.”，由报名 / 早鸟话术转为直接购买引导。日期为核查日。",
+   "engagement": "投放数据未接入",
+   "links": [
+    {
+     "label": "P16 商品页",
+     "url": "https://merachfit.com/products/all-in-one-angled-smith-machine-p16"
+    }
+   ]
   }
  ],
  "meta": {
@@ -3526,13 +4094,13 @@
     "name": "EDM · 官方邮件",
     "on": true,
     "first": "2026-08-30",
-    "note": "10/9 起 22 封邮件附 P16 模块或内容（含 10/28、11/3、11/7、11/16 四封专题邮件）；P16 链接点击累计约 1,103 人（截至 11/30）；11/17–11/23 三封黑五邮件无 P16 入口，11/25–11/27 四封恢复（20 人）；另有 P16 | Early Bird Welcome 自动化流程；11/29 两封黑五邮件 P16 点击 8 人"
+    "note": "10/9 起 22 封邮件附 P16 模块或内容（含 10/28、11/3、11/7、11/16 四封专题邮件）；P16 链接点击累计约 1,262 人（截至 12/7）；11/17–11/23 三封黑五邮件无 P16 入口，11/25–11/27 四封恢复（20 人）；另有 P16 | Early Bird Welcome 自动化流程；11/29 两封黑五邮件 P16 点击 8 人；11/30 “Athletes’ Choice”邮件 3 人；12/2 第五封 P16 专题邮件（143 人），12/4 圣诞邮件 13 人；Welcome Flow 新增 P16 入口"
    },
    {
     "name": "SMS · 官方短信",
     "on": true,
     "first": "2026-11-17",
-    "note": "11/17 首条 P16 短信（新客 $2,149.99、限 300 台），送达 2,984、点击 60 人、退订率 1.94%"
+    "note": "11/17 首条 P16 短信（新客 $2,149.99、限 300 台），送达 2,984、点击 60 人、退订率 1.94%；11/28–12/1 促销短信均未含 P16"
    },
    {
     "first": "2026-09-07",
@@ -3544,7 +4112,7 @@
     "name": "Google 搜索广告",
     "on": true,
     "first": "2026-11-06",
-    "note": "11/6 发现 P16 品牌词搜索广告在投；11/9 文案更新为“MERACH Official P16 - Build Your Garage Gym”，竞品 Major Fitness 同词竞价"
+    "note": "11/6 发现 P16 品牌词搜索广告在投；11/9 文案更新为“MERACH Official P16 - Build Your Garage Gym”，竞品 Major Fitness 同词竞价；12/7 文案为“MERACH Official P16 - Shop P16 Now”"
    },
    {
     "first": "2026-09-24",
@@ -3555,19 +4123,19 @@
    {
     "first": "2026-09-24",
     "name": "Facebook · Merachfit.us",
-    "note": "与 IG 同步；10/20 首发 P16 视频；10/21–11/1 无 P16 内容；开售后发布 1:53 发布片 Reel；11/12 分享 IG 早鸟帖；11/13–11/23 无 P16 内容；11/22、11/27 同步 P16 帖与短视频",
+    "note": "与 IG 同步；10/20 首发 P16 视频；10/21–11/1 无 P16 内容；开售后发布 1:53 发布片 Reel；11/12 分享 IG 早鸟帖；11/13–11/23 无 P16 内容；11/22、11/27 同步 P16 帖与短视频；12/2 达人 @starboy_camair 内容被转发；12/7 主页 feed 未能加载",
     "on": true
    },
    {
     "first": "2026-09-24",
     "name": "Instagram · merachfit",
-    "note": "官方累计 P16 帖 20 篇；11/22、11/27 黑五期间各 1 篇；11/21 起达人 @thejamestownsend、@starboy_camair、@drdavecandy、@more4lifept 发布 P16 内容",
+    "note": "官方累计 P16 帖 20 篇；11/22、11/27 黑五期间各 1 篇；11/21 起达人 @thejamestownsend、@starboy_camair、@drdavecandy、@more4lifept 发布 P16 内容；11/28–12/2 新增达人 @therealmaddyotto、@fred_duncan，@starboy_camair 累计 3 条；官方 12/1–12/7 无 P16 帖",
     "on": true
    },
    {
     "first": "2026-09-25",
     "name": "X · Merachfit",
-    "note": "同步 IG 内容，共 6 篇 P16 帖（9/24–10/19），互动近零；10/23 后无新帖",
+    "note": "同步 IG 内容，共 7 篇 P16 帖（9/24–10/19 6 篇，11/27 1 篇），互动近零；12/2 达人 Fred Duncan 发布 P16 帖（34 赞）",
     "on": true
    },
    {
@@ -3578,35 +4146,35 @@
    },
    {
     "name": "TikTok",
-    "note": "官方账号自 2024 年起未更新；11/16 起达人 @carlosmurray706 持续发布 P16 带货视频，约 11/27 @100proofflowfitness 加入（引导 TikTok Shop 购物车）；11/29 @100proofflowfitness 新视频",
+    "note": "官方账号自 2024 年起未更新；11/16 起达人 @carlosmurray706 持续发布 P16 带货视频，约 11/27 @100proofflowfitness 加入（引导 TikTok Shop 购物车）；11/29 @100proofflowfitness 新视频；12/2 @starboy_camair 肩部训练（约 1.3 万播放）；12/6 @100proofflowfitness 再发 2 条",
     "on": false
    },
    {
     "name": "YouTube",
-    "note": "官方 P16 视频 9 条：Shorts 5 条（10/20、11/2×2、11/25、11/27），横版 4 条；累计约 8.3 万播放（11/29），发布片约 5.2 万；11/23 第三方评测频道 Science Based Fitness Reviews 发布 P16 短视频",
+    "note": "官方 P16 视频 11 条：Shorts 7 条（10/20、11/2×2、11/25、11/27、12/1、12/3），横版 4 条；累计约 9.5 万播放（12/7），发布片 59,054；第三方评测 2 条：Science Based Fitness Reviews（11/23）、Frank Medrano（12/1，6,301 播放，码 p16frank）",
     "on": true,
     "first": "2026-10-20"
    },
    {
     "name": "官网 merachfit.com",
-    "note": "Early Access 页 10/9 上线；11/1 起商品页开放预订（$2,299.99，预计 11/15 发货）；11/3 起新落地页 /pages/p16-all-in-one-angled-smith-machine 公布两阶段权益；FAQ 占位符等口径问题未解决；11/1 前后新增 HandyBuddy 安装服务页（起价 $685.95）；11/9 Early Access 页已跳转至新落地页；11/16 落地页切换黑五阶段（$150，限 300 单），商品页未同步；官网 P16 累计 13 单（截至 11/16）；11/23 商品页同步 P16-150OFF，仍残留早鸟文案，Strength 分类页 P16 不再置顶；官网 P16 累计 17 单（截至 11/23）；11/29 黑五倒计时至 11/30，FAQ 新增发货箱数与白手套配送，早鸟标签仍在；官网 P16 累计 21 单（截至 11/28）；官网 P16 累计 23 单（截至 11/29）",
+    "note": "Early Access 页 10/9 上线；11/1 起商品页开放预订（$2,299.99，预计 11/15 发货）；11/3 起新落地页 /pages/p16-all-in-one-angled-smith-machine 公布两阶段权益；FAQ 占位符等口径问题未解决；11/1 前后新增 HandyBuddy 安装服务页（起价 $685.95）；11/9 Early Access 页已跳转至新落地页；11/16 落地页切换黑五阶段（$150，限 300 单），商品页未同步；官网 P16 累计 13 单（截至 11/16）；11/23 商品页同步 P16-150OFF，仍残留早鸟文案，Strength 分类页 P16 不再置顶；官网 P16 累计 17 单（截至 11/23）；11/29 黑五倒计时至 11/30，FAQ 新增发货箱数与白手套配送，早鸟标签仍在；官网 P16 累计 21 单（截至 11/28）；官网 P16 累计 23 单（截至 11/29）；官网 P16 累计 25 单（截至 11/30）；12/1 起圣诞阶段：撤下 P16-150OFF 与早鸟标签，改为满 $1,500 / $2,500 / $3,500 立减 $100 / $150 / $200 + 赠品；12/7 落地页改版（不再展示价格与权益），Strength 页 P16 重新置顶；官网 P16 累计 28 单（截至 12/6）",
     "on": true,
     "first": "2026-10-09"
    },
    {
     "name": "Amazon",
-    "note": "11/30 Google 结果中仍未见 P16",
+    "note": "12/7 未能核查（Google 验证码、amazon.com 无法访问）；此前未见 P16",
     "on": false
    },
    {
     "name": "Best Buy / Walmart 等零售",
-    "note": "11/30 发现 Best Buy 上架 ELITE（型号 MR-P16B3，$2,899.99，比较价 $3,699.99）；新闻稿称 Standard 版走零售，尚未见",
+    "note": "11/30 发现 Best Buy 上架 ELITE（型号 MR-P16B3，$2,899.99，比较价 $3,699.99）；新闻稿称 Standard 版走零售，尚未见；12/7 页面无变化，仍无评价",
     "on": true,
     "first": "2026-11-30"
    },
    {
     "name": "KOL / 媒体评测",
-    "note": "11/8 Trend Hunter；11/16 Athletech 专访；11/16 起 TikTok 达人；11/21–11/27 Instagram 达人 4 位、Dr. Dave Candy 专属码 p16dave、YouTube 评测 1 条、约 11/24 Generation Iron 评测",
+    "note": "11/8 Trend Hunter；11/16 Athletech 专访；11/16 起 TikTok 达人；11/21–11/27 Instagram 达人 4 位、Dr. Dave Candy 专属码 p16dave、YouTube 评测 1 条、约 11/24 Generation Iron 评测；12/1 Frank Medrano YouTube 评测（码 p16frank）；12/2 Fred Duncan（码 p16fred）与 @starboy_camair 第三条；约 12/3 Generation Iron 最佳一体化器材专题",
     "on": true,
     "first": "2026-11-08"
    },
@@ -3651,17 +4219,17 @@
    {
     "confirmed": true,
     "label": "传播口号",
-    "value": "Two Bar Paths. One Smooth Pull. / Free-weight feel with machine backup. / A new era for MERACH starts here."
+    "value": "Two Bar Paths. One Smooth Pull. / Free-weight feel with machine backup. / A new era for MERACH starts here. / Two Bar Paths. One Pull.（12/7 落地页）"
    },
    {
-    "label": "早鸟权益",
-    "value": "11/1–11/15（已结束）：立减 $200（码 P16-200OFF）+ 价值 $200 赠品（100 lb 杠铃片 / 折叠训练凳）+ 24 小时优先客服；11/16–11/30 黑五：新客立减 $150（码 P16-150OFF），限前 300 单，赠价值 $200 配件；两阶段均含 3 个月保价",
+    "label": "阶段权益",
+    "value": "11/1–11/15（已结束）：立减 $200（码 P16-200OFF）+ 价值 $200 赠品（100 lb 杠铃片 / 折叠训练凳）+ 24 小时优先客服；11/16–11/30 黑五：新客立减 $150（码 P16-150OFF），限前 300 单，赠价值 $200 配件；两阶段均含 3 个月保价；12/1 起圣诞阶段：P16 满 $1,500 / $2,500 / $3,500 立减 $100 / $150 / $200，附赠品（12/2 邮件称 $129.98 赠品包）",
     "confirmed": true
    },
    {
     "confirmed": true,
     "label": "价格",
-    "value": "PRO $2,299.99 / ELITE $2,899.99；黑五 PRO 新客价 $2,149.99、订阅用户价 $2,099.99（落地页）；支持分期（首付 25%）"
+    "value": "PRO $2,299.99 / ELITE $2,899.99（12/7 未变）；黑五 PRO 新客价 $2,149.99、订阅用户价 $2,099.99（11/16–11/30，已结束）；支持分期（首付 25%）"
    },
    {
     "confirmed": true,
@@ -3671,7 +4239,7 @@
    {
     "confirmed": true,
     "label": "首发渠道",
-    "value": "官网商品页；Best Buy 上架 ELITE（MR-P16B3，$2,899.99，11/30 发现）；TikTok 达人视频引导购物车，疑似已上 TikTok Shop（待确认）；Amazon 未见"
+    "value": "官网商品页；Best Buy 上架 ELITE（MR-P16B3，$2,899.99，11/30 发现）；TikTok 达人视频引导购物车，疑似已上 TikTok Shop（待确认）；Amazon 未见（12/7 未能核查）"
    },
    {
     "label": "功能组成",
@@ -3697,11 +4265,16 @@
     "label": "支付方式",
     "value": "支持分期（首付 25%）与 HSA / FSA 支付",
     "confirmed": true
+   },
+   {
+    "label": "达人专属码",
+    "value": "p16dave（Dr. Dave Candy，6% off）、p16frank（Frank Medrano）、p16fred（Fred Duncan，8% off）",
+    "confirmed": true
    }
   ],
   "method": "数据口径：Instagram、Facebook、Threads 与 EDM 为实际发布日期并附单帖链接（个别未能定位单帖的指向账号主页）；官网页面日期按社媒首次引导报名的日期记录；Reddit 日期依据 Google 搜索结果显示的相对时间推算，误差约 ±1 天，内容取自搜索摘要，链接指向所在社区或发帖账号主页。",
   "qualityMethod": "评级口径：综合产出频率、内容信息量与卖点清晰度、行动引导（CTA）、互动表现（对比账号同期其他内容）与跨渠道协同五个方面，分为“优 / 良 / 中 / 弱”四档，“—”表示本期无产出。评级为定性判断，供内部讨论参考。",
-  "metricsMethod": "数据口径：EDM 数据来自 Klaviyo（Campaign 报表），打开率、点击率按送达人数计算，CTOR 为点击人数 ÷ 打开人数；“P16 链接点击”为点击 P16 落地页或商品页链接的独立人数（11/3 起含新落地页），已剔除机器点击，P16 占比 = P16 链接点击人数 ÷ 该邮件点击人数（两者统计口径略有差异，为近似值）。EDM / SMS 数据取数日 11/30；社媒数据为公开页面快照（Instagram、YouTube、Threads、TikTok 11/30 抓取，X、Facebook 11/30 未核查，YouTube 发布片与 Shorts 播放为页面显示的约数；Reddit 11/30 核查），Reddit 评论数取自 Google 搜索结果（Reddit 无法直接访问，点赞数暂缺），曝光、触达等需 Meta Business Suite / YouTube Studio 后台权限，当前未接入。 官网订单数来自 Shopify Analytics（商品名含 P16，太平洋时间），只计订单数，不含金额。 SMS 数据来自 Klaviyo Campaign 报表，不计入 EDM 表格；TikTok 达人视频播放取自 Google 搜索结果显示的约数。"
+  "metricsMethod": "数据口径：EDM 数据来自 Klaviyo（Campaign 报表），打开率、点击率按送达人数计算，CTOR 为点击人数 ÷ 打开人数；“P16 链接点击”为点击 P16 落地页或商品页链接的独立人数（11/3 起含新落地页），已剔除机器点击，P16 占比 = P16 链接点击人数 ÷ 该邮件点击人数（两者统计口径略有差异，为近似值）。EDM / SMS 数据取数日 12/7；社媒数据为公开页面快照（Instagram、YouTube、Threads、TikTok、X 12/7 抓取，Facebook 12/7 主页未能加载、未核查，YouTube 发布片与 Shorts 播放为页面显示的约数；Reddit 12/7 核查；Amazon 12/7 未能核查），Reddit 评论数取自 Google 搜索结果（Reddit 无法直接访问，点赞数暂缺），曝光、触达等需 Meta Business Suite / YouTube Studio 后台权限，当前未接入。 官网订单数来自 Shopify Analytics（商品名含 P16，太平洋时间），只计订单数，不含金额。 SMS 数据来自 Klaviyo Campaign 报表，不计入 EDM 表格；TikTok 达人视频播放取自 Google 搜索结果显示的约数。"
  },
  "channelOrder": [
   "EDM",
@@ -3722,28 +4295,28 @@
   "PR 新闻稿"
  ],
  "overall": {
-  "summary": "8/30–11/30 共 9 期。P16 由 EDM 问卷共创起步，经 Reddit 社区铺垫（9 月）、社媒 Coming Soon（9/24 起）、官网 Early Access 留资（10/9 起），于 11/1 开售（PRO $2,299.99 / ELITE $2,899.99），11/16 起进入黑五阶段（新客立减 $150，限 300 单）并转为现货，11/30 前后 ELITE 上架 Best Buy。官网累计 23 单（ELITE 17 / PRO 6）。EDM 4 封专题 + 多封模块邮件 P16 链接点击约 1,103 人，11/17 新增 SMS；PR 两篇新闻稿，11/21 起达人与媒体评测集中出现。YouTube 官方 9 条视频累计约 8.3 万播放、Instagram 官方 P16 帖累计约 520 赞（11/30 快照）。",
+  "summary": "8/30–12/7 共 10 期。P16 由 EDM 问卷共创起步，经 Reddit 社区铺垫（9 月）、社媒 Coming Soon（9/24 起）、官网 Early Access 留资（10/9 起），于 11/1 开售（PRO $2,299.99 / ELITE $2,899.99），11/16 起进入黑五阶段并转为现货，11/30 前后 ELITE 上架 Best Buy，12/1 起切换圣诞阶段（满额立减 + 赠品）。官网累计 28 单（ELITE 21 / PRO 7）。EDM 5 封专题 + 多封模块邮件 P16 链接点击约 1,262 人；PR 两篇新闻稿；11/21 起达人与媒体评测集中出现，12/1 Frank Medrano 发布首条头部 KOL 长视频评测。YouTube 官方 11 条视频累计约 9.5 万播放、Instagram 官方 P16 帖累计约 520 赞（12/7 快照）。",
   "observations": [
-   "EDM 为主力导流渠道：P16 链接点击累计约 1,103 人，四封专题邮件（10/28 106 人、11/3 192 人、11/7 237 人、11/16 159 人）合计约 63%。黑五阶段未再发 P16 专题，11/25–11/29 六封多产品邮件 P16 模块合计 28 人；退订率回落至 0.3% 左右。",
-   "销售节奏偏慢但在改善：早鸟期 13 单，黑五阶段 10 单（11/21 起基本每 1–2 天 1 单），累计 23 单，ELITE 占 74%；“限 300 单”名额消耗约 4%。",
-   "渠道扩展：11/30 前后 ELITE 上架 Best Buy，为首个零售渠道；TikTok 达人带货持续，TikTok Shop 待确认；Amazon 未见。",
-   "第三方声量在黑五期间放量：两篇新闻稿补齐背书后，Instagram 达人 4 位（@starboy_camair 单条 1,558 赞）、Dr. Dave Candy 专业对比与专属码、Generation Iron 与 YouTube 评测、TikTok 达人 2 位，互动明显高于官方账号；官方社媒黑五期间互动为个位数，Threads、X 自 10/19 后未再发 P16。",
-   "口径问题持续：官网 145 / 220 lb、FAQ 占位符、“Three bar paths”、早鸟文案残留先后出现；Best Buy 比较价 $3,699.99 与官网不一致，新闻稿“零售走 Standard”与实际上架 ELITE 不符。"
+   "EDM 为主力导流渠道：P16 链接点击累计约 1,262 人，五封专题邮件（10/28 106 人、11/3 192 人、11/7 237 人、11/16 159 人、12/2 143 人）合计约 66%；模块邮件单封多在 0–15 人。",
+   "销售节奏平稳偏慢：早鸟期 13 单、黑五阶段 12 单、圣诞阶段首周 3 单，累计 28 单，ELITE 占 75%；KOL 集中发布后尚未见明显订单增量，专属码归因待核对。",
+   "第三方声量已超过官方：Instagram 达人 6 位（@starboy_camair 三条合计约 7,100 赞）、Frank Medrano 与 Science Based Fitness Reviews 两条 YouTube 评测、Generation Iron 两篇、Fred Duncan、Dr. Dave Candy 及 TikTok 带货达人；官方 Instagram / Facebook 黑五后仍以个位数互动为主，未转发达人内容。",
+   "渠道扩展：Best Buy 上架 ELITE（无评价）；TikTok 达人带货持续，TikTok Shop 待确认；Amazon 未见。Threads 自 10/19、Reddit 官方社区自 11/19 后无 P16 新内容。",
+   "口径问题仍在：落地页改版后不展示价格与权益，页脚残留预售 deposit 文案；安装页“Standard / Pro”、新闻稿“三个版本”与官网 PRO / ELITE 不一致；Best Buy 比较价 $3,699.99 与官网不一致。"
   ],
   "next": [
-   "黑五结束（12/1）后的价格、权益与“限 300 单”文案更新",
-   "Best Buy 页面口径统一，PRO / Standard 零售上架节奏",
-   "首批发货后的安装反馈、UGC 与 KOL 长视频实测",
-   "达人专属码订单归因，评估达人 ROI",
+   "达人专属码订单归因，评估 KOL ROI 并决定续约",
+   "落地页补回价格与圣诞权益，统一版本命名与零售页口径",
+   "圣诞截单前 P16 专题邮件与官方社媒转发 KOL 内容",
+   "首批发货后的安装反馈、用户评价（官网、Best Buy）与 UGC",
    "接入 Meta / YouTube / Google Ads 后台数据评估付费渠道转化"
   ],
   "quality": [
    {
     "channel": "EDM",
     "rating": "良",
-    "stats": "27 封（含 4 封专题）· 累计送达 1,402,629 · 加权打开率 48.3% · P16 链接点击约 1,103 人",
-    "good": "10/9 起多数邮件带 P16 入口；“教育内容 + P16 点击人群再营销”与四封专题邮件导流效果最好，11/7 专题 237 人为单封最高。",
-    "issue": "产品邮件末尾模块单封仅 0–45 人；开售日与早鸟截止缺位，黑五首周无 P16 入口；11/5、11/7 退订率 1.4–1.7%。",
+    "stats": "30 封（含 5 封专题）· 累计送达 1,617,124 · 加权打开率 49.2% · P16 链接点击约 1,262 人",
+    "good": "10/9 起多数邮件带 P16 入口；“教育内容 + P16 点击人群再营销”与五封专题邮件导流效果最好，11/7 专题 237 人为单封最高；黑五后 12/2 及时补发专题（143 人）。",
+    "issue": "产品邮件末尾模块单封仅 0–15 人；开售日与早鸟截止缺位，黑五首周无 P16 入口；11/5、11/7 退订率 1.4–1.7%，12/2 专题 0.53%。",
     "advice": "开售期以专题邮件 + 精准分群为主，压缩低互动人群发送，主题行做 A/B 测试。",
     "trend": [
      "2026-09-28",
@@ -3756,7 +4329,7 @@
    {
     "channel": "SMS",
     "rating": "中",
-    "stats": "1 条（11/17）· 送达 2,984 · 点击 60 人 · 退订率 1.94%",
+    "stats": "1 条 P16 短信（11/17）· 送达 2,984 · 点击 60 人 · 退订率 1.94%；11/28–12/1 三条促销短信未含 P16",
     "good": "点击率 2.01%，高于邮件，文案直接给价格与限量。",
     "issue": "退订率偏高，仅发过 1 条。",
     "advice": "限定高意向分群，在黑五当天补发 1 条。"
@@ -3764,15 +4337,15 @@
    {
     "channel": "官网",
     "rating": "中",
-    "stats": "Early Access 页（10/9，11/9 并入新落地页）+ 商品页 + 新落地页 + 安装服务页；官网 P16 累计 23 单（截至 11/29，ELITE 17）",
+    "stats": "新落地页（12/7 改版）+ 商品页 + 安装服务页；圣诞阶段满额立减 + 赠品；官网 P16 累计 28 单（截至 12/6，ELITE 21 / PRO 7）",
     "good": "承接全部渠道流量，规格、安全测试与权益信息最完整，支持分期与 HSA / FSA。",
-    "issue": "规格口径、提前曝光、误用文案、FAQ 占位符、版本与赠品不一致、早鸟文案残留等问题反复出现；黑五首周 5 天零单。",
+    "issue": "规格口径、提前曝光、误用文案、FAQ 占位符、版本与赠品不一致、早鸟文案残留等问题反复出现；12/7 落地页撤下价格与权益，页脚残留预售文案。",
     "advice": "建立上线前文案与参数核对流程，统一上市日期与版本口径。"
    },
    {
     "channel": "Google 搜索广告",
     "rating": "良",
-    "stats": "P16 品牌词广告在投（11/6 发现，11/9 文案更新）",
+    "stats": "P16 品牌词广告在投（11/6 发现；11/9、12/7 文案更新，现为“Shop P16 Now”）",
     "good": "承接品牌词搜索，文案突出一体化与早鸟权益。",
     "issue": "竞品同词竞价；投放数据未接入。",
     "advice": "加强品牌词防守，接入 Google Ads 数据。"
@@ -3787,18 +4360,18 @@
    },
    {
     "channel": "KOL / 媒体",
-    "rating": "良",
-    "stats": "Trend Hunter · Athletech 专访 · Generation Iron 评测 · YouTube 评测 1 条 · Instagram 达人 4 位 · TikTok 达人 2 位",
-    "good": "11/21 起达人与媒体内容集中出现，含专业对比（Dr. Dave Candy）与独立媒体评测；@starboy_camair 单条 1,558 赞为 P16 互动最高；启用达人专属码。",
-    "issue": "多为合作 / 联盟内容，长期使用与长视频实测仍缺；TikTok 达人播放低。",
+    "rating": "优",
+    "stats": "Trend Hunter · Athletech 专访 · Generation Iron 2 篇 · YouTube 评测 2 条（含 Frank Medrano）· Instagram 达人 6 位 · Fred Duncan · TikTok 达人 2 位",
+    "good": "11/21 起达人与媒体内容持续出现，12/1 Frank Medrano（182 万订阅）长视频评测落地；@starboy_camair 12/2 单条 3,926 赞为 P16 互动最高；专属码已覆盖 p16dave、p16frank、p16fred。",
+    "issue": "多为合作 / 联盟内容，订单归因未知；官方账号未转发；TikTok 达人播放低。",
     "advice": "以专属码订单评估 ROI，续约高互动达人，争取长视频实测。"
    },
    {
     "channel": "Instagram",
     "rating": "中",
-    "stats": "官方 20 篇 · 累计约 520 赞 · 约 85 评论（11/29 快照）",
+    "stats": "官方 20 篇 · 累计约 520 赞 · 约 87 评论（12/7 快照）；12/1–12/7 无 P16 新帖",
     "good": "品牌叙事帖与早鸟招募帖表现最好，“评论 P16 领链接”带动评论。",
-    "issue": "同日多篇近重复帖分流互动；多次断更；黑五期间官方帖互动为个位数，远低于达人内容。",
+    "issue": "同日多篇近重复帖分流互动；多次断更；黑五后官方帖互动为个位数，远低于达人内容，且未转发达人帖。",
     "advice": "同主题合并为轮播，保持周更，增加真人演示与付费加热。"
    },
    {
@@ -3812,15 +4385,15 @@
    {
     "channel": "YouTube",
     "rating": "中",
-    "stats": "官方 9 条（Shorts 5、横版 4）· 累计约 8.3 万播放（11/29）",
-    "good": "发布片、安全测试与安装视频结构完整，发布片约 5.2 万播放；11/25 起恢复更新 Shorts。",
-    "issue": "播放集中在疑似投放视频，新 Shorts 仅 200–400 播放，点赞评论极少。",
+    "stats": "官方 11 条（Shorts 7、横版 4）· 累计约 9.5 万播放（12/7），发布片 59,054",
+    "good": "发布片、安全测试与安装视频结构完整；11/25 起恢复 Shorts，12/1、12/3 两条训练演示各约 1,100 播放。",
+    "issue": "播放集中在疑似投放视频，Shorts 点赞评论极少，未附商品链接。",
     "advice": "测试与安装视频嵌入商品页，投放附商品页链接与早鸟截止提示。"
    },
    {
     "channel": "Facebook",
     "rating": "弱",
-    "stats": "约 12 次同步发布（含 4 条视频）",
+    "stats": "约 13 次同步发布（含 5 条视频）；12/7 主页 feed 未能加载，未核查",
     "good": "与 IG / YouTube 同步，覆盖 28K 粉丝主页。",
     "issue": "内容完全复用，互动低或未能获取。",
     "advice": "利用社群小组差异化分发，开售贴小额加热。"
@@ -3836,9 +4409,9 @@
    {
     "channel": "X",
     "rating": "弱",
-    "stats": "6 篇（9/24–10/19）· 互动合计 1 赞",
+    "stats": "7 篇（9/24–10/19 6 篇、11/27 1 篇）· 互动合计 1 赞",
     "good": "关键节点有同步。",
-    "issue": "互动几乎为零，开售未同步。",
+    "issue": "互动几乎为零；开售与黑五仅 11/27 同步 1 条。",
     "advice": "维持低频同步，覆盖早鸟截止节点。"
    },
    {
