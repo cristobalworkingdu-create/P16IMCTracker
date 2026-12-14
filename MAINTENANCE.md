@@ -29,7 +29,8 @@
 - 社媒曝光 / 触达、Google Ads 数据需后台权限，当前未接入。
 - 发布兜底（12/7）：云端 git push 被拒且 Chrome 无 file_upload 工具时，在 /upload/main 页内用 JS 从 raw.githubusercontent.com 取上一提交的 data.json / index.html，注入 gzip+base64 补丁（分块传入并逐块核对 SHA-256）重建新文件，核对整体 SHA-256 与本地一致后用 DataTransfer 赋给 input[type=file]，再提交。
 - Artifact 设为公开后，Artifact 工具拒绝 publish / edit（12/7）；需所有者先在 Artifact 页面取消公开再同步。
-- Amazon 在 Chrome 中“不允许导航”；Google 连续约 5 次搜索触发验证码，Amazon 查询放在最后或改用其他方式。
+- 12/14：云端 git push 仍被拒；Chrome file_upload 可用（文件需放在 /home/claude 下，/mnt/user-data/outputs 下的文件可能被拒），经 /upload/main 上传提交成功。Artifact 仍为公开，publish_files 被拒。
+- Amazon：12/14 起 P16 已上架 Amazon（Google “Merach P16 amazon” 可见商品页与赞助广告）；Amazon 在 Chrome 中“不允许导航”；Google 连续约 5 次搜索触发验证码，Amazon 查询放在最后或改用其他方式。
 
 ## 页面格式约定
 - 板块顺序：发布阶段 → 本期要点 → 本期新增内容（渠道 × 日期矩阵）/ 渠道累计表现 → 渠道状态 → 已知产品信息 → 渠道数据明细 → 内容质量分析 · 分渠道 → 累计时间线 → 数据口径 → 署名。
